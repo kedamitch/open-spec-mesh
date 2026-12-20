@@ -199,3 +199,7 @@ npm run sync:workflow
 评估默认JSON并保持既有退出行为：incomplete也可能退出0；自动化可用 `--fail-on-incomplete` 令其退出3，动作检查失败为1、参数错误为2。即使 `supported_checks_passed`，语义质量与人工验收仍未验证。
 
 新目标默认Quick，不因“端到端”或加载sdd-do升级SDD；Quick无正式Change/Task/Delivery链，直接交付摘要。保留完整结构只约束既有文档和明确SDD目标；[单任务短写](sdd-init/references/single-task-example.md)保留必要目标/约束/验收。按需迁移旧回退：`node bin/open-spec-mesh.js install --host codex --migrate-legacy-agent-defaults`（仅旧gpt-5.6-luna，不改Main或其他自定义模型）。本机真实模型验证：`node scripts/verify_codex_live.js --run --output PRIVATE_DIR`，可能计费，不是默认检查。
+
+## 许可证
+
+项目自有内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，第三方内容及旧版本见[许可范围](LICENSING.md)。
