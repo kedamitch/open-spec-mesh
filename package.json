@@ -1,6 +1,7 @@
 {
   "name": "open-spec-mesh",
   "version": "0.3.0",
+  "license": "SEE LICENSE IN LICENSE",
   "private": false,
   "type": "module",
   "description": "Node.js runtime for Open Spec Mesh first-party tools",
