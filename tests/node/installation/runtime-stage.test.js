@@ -16,7 +16,7 @@ test('published file selection contains install routes and canonical resources, 
     'npm-shrinkwrap.json', 'docs/index.md', 'sdd-req/SKILL.md', 'sdd-design/SKILL.md', 'sdd-plan/SKILL.md',
     'sdd-req/scripts/new_change.js', 'sdd-design/scripts/ensure_design.js', 'sdd-plan/scripts/new_task.js',
     'sdd-plan/references/task-design-template.md', 'sdd-plan/references/execution-plan-template.md',
-    'sdd-do/SKILL.md', 'typesafe-laya/LICENSE',
+    'sdd-do/SKILL.md', 'LICENSE', 'LICENSING.md', 'typesafe-laya/LICENSE',
   ]) assert.equal(files.includes(required), true, `missing ${required}`);
   assert.equal(files.includes('sdd-change/SKILL.md'), false);
   assert.equal(files.some(file => file.startsWith('sdd-change/scripts/')), false);
