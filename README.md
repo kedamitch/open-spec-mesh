@@ -199,3 +199,7 @@ Without a historical Graph, legacy first-pass/rework measures are not applicable
 Evaluation defaults to JSON and retains the existing exit behavior: incomplete can exit 0. Opt in to `--fail-on-incomplete` for exit 3; action failures exit 1 and argument errors exit 2. Even `supported_checks_passed` leaves semantic quality and human acceptance unverified.
 
 New goals default to Quick: neither end-to-end requests nor loading sdd-do creates a formal Change/Task/Delivery chain. Preserve existing structure; use [short single-task SDD examples](sdd-init/references/single-task-example.md) only when SDD is explicitly selected. Codex install can explicitly migrate only the legacy fallback with `--migrate-legacy-agent-defaults`, preserving Main and other overrides. `node scripts/verify_codex_live.js --run --output PRIVATE_DIR` opts into paid real inference, never a routine/core/full check.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) for material covered by the [license scope](LICENSING.md).
