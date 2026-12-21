@@ -30,6 +30,7 @@
   },
   "icon": "./dsh/icon.svg",
   "files": [
+    "LICENSE",
     "LICENSING.md",
     "dsh/**/*.mjs",
     "dsh/**/*.yml",
